@@ -1,0 +1,24 @@
+{
+  "name": "Ритм",
+  "short_name": "Ритм",
+  "lang": "ru",
+  "id": "/day/",
+  "start_url": "/day/",
+  "scope": "/day/",
+  "display": "standalone",
+  "theme_color": "#f6f7f3",
+  "background_color": "#f6f7f3",
+  "description": "Паузы, прогулки и маленькие дела на каждый день",
+  "icons": [
+    {
+      "src": "ritm-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "ritm-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

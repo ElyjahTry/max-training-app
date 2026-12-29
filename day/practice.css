@@ -1,0 +1,164 @@
+.pr-session {
+  --pr-forest: #163e34;
+  --pr-quiet: #49675c;
+  --pr-mint: #e8f3e8;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 14px clamp(16px, 5vw, 26px) max(20px, env(safe-area-inset-bottom));
+  color: var(--pr-forest);
+  font-family: Onest, -apple-system, system-ui, sans-serif;
+  text-align: center;
+  line-height: 1.4;
+  font-size: 1rem;
+  font-weight: 450;
+  letter-spacing: normal;
+  font-variant-numeric: tabular-nums;
+}
+.pr-session *, .pr-session *::after, .pr-session *::before { box-sizing: border-box; }
+.pr-session [hidden] { display: none; }
+.pr-top, .pr-clock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.pr-top {
+  gap: 8px;
+  color: var(--pr-forest);
+  font-size: 1.125rem;
+  font-weight: 650;
+  letter-spacing: -.025em;
+}
+.pr-session button {
+  display: inline-flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  appearance: none;
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  box-shadow: none;
+  font-family: inherit;
+  font-weight: 600;
+  line-height: 1.25;
+  color: inherit;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color .18s ease, transform .18s ease;
+}
+.pr-session button:focus-visible { outline: 3px solid #26956d; outline-offset: 3px; }
+.pr-session button:active { transform: scale(.97); }
+.pr-session button svg { display: block; width: 22px; height: 22px; flex-shrink: 0; }
+.pr-session .pr-close {
+  width: 44px;
+  height: 44px;
+  color: var(--pr-forest);
+  background: #edf4eb;
+}
+.pr-session .pr-illustration {
+  display: block;
+  margin: 12px auto 16px;
+  width: min(81%, 256px, 31vh);
+  width: min(81%, 256px, 31svh);
+  height: auto;
+  aspect-ratio: 1;
+  overflow: visible;
+  fill: none;
+}
+.pr-count {
+  font-family: inherit;
+  font-size: 36px;
+  font-weight: 650;
+}
+.pr-session .pr-prompt { min-height: 8.4rem; }
+.pr-prompt .pr-title {
+  margin: 0 0 .45rem;
+  padding: 0;
+  font: inherit;
+  font-size: clamp(1.38rem, 6.7vw, 1.7rem);
+  font-weight: 670;
+  color: var(--pr-forest);
+  letter-spacing: -.035em;
+  line-height: 1.18;
+  text-wrap: balance;
+}
+.pr-prompt .pr-instruction {
+  padding: 0;
+  margin: 0 auto;
+  max-width: 35ch;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.42;
+  color: var(--pr-quiet);
+  text-wrap: pretty;
+}
+.pr-choices, .pr-clock {
+  margin: .6rem 0 .87rem;
+  min-height: 52px;
+  border-radius: 26px;
+  background: var(--pr-mint);
+}
+.pr-choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 4px;
+}
+.pr-choices button {
+  min-height: 44px;
+  font-size: .94rem;
+  background: transparent;
+  color: var(--pr-quiet);
+}
+.pr-choices button[aria-pressed=true] {
+  color: var(--pr-forest);
+  background: #fffef9;
+  box-shadow: 0 1px 5px #163e3417;
+}
+.pr-clock {
+  padding: 6px 19px;
+  gap: 6px;
+  background: #f0f6ec;
+  color: var(--pr-quiet);
+  font-weight: 550;
+  font-size: .94rem;
+}
+.pr-time {
+  color: var(--pr-forest);
+  font-size: 1.32rem;
+  font-weight: 650;
+  letter-spacing: -.025em;
+}
+.pr-session .pr-primary {
+  width: 100%;
+  min-height: 54px;
+  padding: 12px;
+  font-size: 1.03rem;
+  color: #fffef9;
+  background: var(--pr-forest);
+}
+.pr-session[data-pr-state=finished] .pr-primary {
+  background: #ffdf71;
+  color: var(--pr-forest);
+}
+@media (max-width: 360px) {
+  .pr-session .pr-prompt { min-height: 9.1rem; }
+  .pr-session .pr-primary { font-size: .96rem; }
+}
+@media (max-height: 700px) {
+  .pr-session { padding-top: 8px; padding-bottom: max(12px, env(safe-area-inset-bottom)); }
+  .pr-session .pr-illustration { margin: 3px auto 10px; width: min(65%, 26vh); width: min(65%, 26svh); }
+  .pr-choices, .pr-clock { margin: .25rem 0 .6rem; }
+}
+@media (max-height: 480px) and (min-width: 480px) {
+  .pr-session .pr-illustration { float: left; width: 32%; margin-right: 12px; }
+  .pr-session .pr-prompt { margin-top: 8px; }
+  .pr-choices, .pr-clock { clear: both; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pr-session button { transition: none; }
+  .pr-session button:active { transform: none; }
+}

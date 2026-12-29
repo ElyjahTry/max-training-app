@@ -1,0 +1,501 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Everybodyloves//Ritm//RU
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ритм
+BEGIN:VEVENT
+UID:ritm-breakfast-0@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261227T090000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Завтрак · Овсянка с ягодами и йогурт
+ ом
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Овсянка с ягодами и йогуртом.
+URL:https://training.everybodyloves.ru/day/#breakfast
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Завтрак · Овсянка с ягодами и йогу
+ ртом · Овсянка с ягодами и йогуртом.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-breakfast-1@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T090000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Завтрак · Яичница с помидорами и цел
+ ьнозерновым тостом
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Яичница с помидорами и цельнозерн
+ овым тостом.
+URL:https://training.everybodyloves.ru/day/#breakfast
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Завтрак · Яичница с помидорами и ц
+ ельнозерновым тостом · Яичница с помидо
+ рами и цельнозерновым тостом.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-breakfast-2@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261222T090000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Завтрак · Творог с грушей и орехами
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Творог с грушей и орехами.
+URL:https://training.everybodyloves.ru/day/#breakfast
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Завтрак · Творог с грушей и орехам
+ и · Творог с грушей и орехами.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-breakfast-3@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261223T090000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Завтрак · Тост с хумусом\, огурцом и з
+ еленью
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Тост с хумусом\, огурцом и зеленью.
+URL:https://training.everybodyloves.ru/day/#breakfast
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Завтрак · Тост с хумусом\, огурцом 
+ и зеленью · Тост с хумусом\, огурцом и зел
+ енью.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-breakfast-4@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261224T090000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Завтрак · Гречневая каша с молоком и 
+ бананом
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Гречневая каша с молоком и бананом
+ .
+URL:https://training.everybodyloves.ru/day/#breakfast
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Завтрак · Гречневая каша с молоком
+  и бананом · Гречневая каша с молоком и б
+ ананом.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-breakfast-5@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261225T090000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Завтрак · Омлет со шпинатом и хлебом
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Омлет со шпинатом и хлебом.
+URL:https://training.everybodyloves.ru/day/#breakfast
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Завтрак · Омлет со шпинатом и хлеб
+ ом · Омлет со шпинатом и хлебом.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-breakfast-6@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261226T090000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Завтрак · Йогурт с овсяными хлопьями
+  и яблоком
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Йогурт с овсяными хлопьями и яблок
+ ом.
+URL:https://training.everybodyloves.ru/day/#breakfast
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Завтрак · Йогурт с овсяными хлопья
+ ми и яблоком · Йогурт с овсяными хлопьям
+ и и яблоком.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-move1@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T103000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Разминка и вода
+RRULE:FREQ=DAILY
+DESCRIPTION:Сделай пару глотков воды и разомни
+  плечи.
+URL:https://training.everybodyloves.ru/day/#move1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Разминка и вода · Сделай пару глот
+ ков воды и разомни плечи.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-lunch-0@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261227T130000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Обед · Рис\, курица и салат из свежих 
+ овощей
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Рис\, курица и салат из свежих овощ
+ ей.
+URL:https://training.everybodyloves.ru/day/#lunch
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Обед · Рис\, курица и салат из свежи
+ х овощей · Рис\, курица и салат из свежих 
+ овощей.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-lunch-1@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T130000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Обед · Гречка с индейкой\, огурцами и 
+ зеленью
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Гречка с индейкой\, огурцами и зеле
+ нью.
+URL:https://training.everybodyloves.ru/day/#lunch
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Обед · Гречка с индейкой\, огурцами
+  и зеленью · Гречка с индейкой\, огурцами 
+ и зеленью.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-lunch-2@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261222T130000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Обед · Чечевичный суп с овощами и тос
+ том
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Чечевичный суп с овощами и тостом.
+URL:https://training.everybodyloves.ru/day/#lunch
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Обед · Чечевичный суп с овощами и т
+ остом · Чечевичный суп с овощами и тосто
+ м.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-lunch-3@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261223T130000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Обед · Пита с нутом\, томатами и йогур
+ товым соусом
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Пита с нутом\, томатами и йогуртовы
+ м соусом.
+URL:https://training.everybodyloves.ru/day/#lunch
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Обед · Пита с нутом\, томатами и йог
+ уртовым соусом · Пита с нутом\, томатами 
+ и йогуртовым соусом.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-lunch-4@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261224T130000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Обед · Картофель с рыбой и овощным са
+ латом
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Картофель с рыбой и овощным салато
+ м.
+URL:https://training.everybodyloves.ru/day/#lunch
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Обед · Картофель с рыбой и овощным 
+ салатом · Картофель с рыбой и овощным са
+ латом.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-lunch-5@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261225T130000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Обед · Булгур с фасолью и сладким пер
+ цем
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Булгур с фасолью и сладким перцем.
+URL:https://training.everybodyloves.ru/day/#lunch
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Обед · Булгур с фасолью и сладким п
+ ерцем · Булгур с фасолью и сладким перце
+ м.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-lunch-6@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261226T130000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Обед · Рисовая лапша с курицей и овощ
+ ами
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Рисовая лапша с курицей и овощами.
+URL:https://training.everybodyloves.ru/day/#lunch
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Обед · Рисовая лапша с курицей и ов
+ ощами · Рисовая лапша с курицей и овощам
+ и.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-walk@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T140000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Прогулка
+RRULE:FREQ=DAILY
+DESCRIPTION:Если удобно\, выйди на 20 минут посл
+ е обеда.
+URL:https://training.everybodyloves.ru/day/#walk
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Прогулка · Если удобно\, выйди на 20 
+ минут после обеда.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-breathe@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T153000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Вода и минута дыхания
+RRULE:FREQ=DAILY
+DESCRIPTION:Если хочется\, выпей воды. Затем сд
+ елай несколько спокойных вдохов и выдох
+ ов.
+URL:https://training.everybodyloves.ru/day/#breathe
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Вода и минута дыхания · Если хочет
+ ся\, выпей воды. Затем сделай несколько с
+ покойных вдохов и выдохов.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-dinner-0@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261227T191500
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Ужин · Запечённая рыба с картофелем 
+ и брокколи
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Запечённая рыба с картофелем и бро
+ кколи.
+URL:https://training.everybodyloves.ru/day/#dinner
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ужин · Запечённая рыба с картофеле
+ м и брокколи · Запечённая рыба с картофе
+ лем и брокколи.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-dinner-1@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T191500
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Ужин · Паста с томатами\, тунцом и зел
+ енью
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Паста с томатами\, тунцом и зеленью
+ .
+URL:https://training.everybodyloves.ru/day/#dinner
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ужин · Паста с томатами\, тунцом и з
+ еленью · Паста с томатами\, тунцом и зеле
+ нью.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-dinner-2@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261222T191500
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Ужин · Тёплый салат из нута\, тыквы и 
+ феты
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Тёплый салат из нута\, тыквы и феты.
+URL:https://training.everybodyloves.ru/day/#dinner
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ужин · Тёплый салат из нута\, тыквы 
+ и феты · Тёплый салат из нута\, тыквы и фе
+ ты.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-dinner-3@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261223T191500
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Ужин · Рис с тофу и тушёными овощами
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Рис с тофу и тушёными овощами.
+URL:https://training.everybodyloves.ru/day/#dinner
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ужин · Рис с тофу и тушёными овощам
+ и · Рис с тофу и тушёными овощами.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-dinner-4@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261224T191500
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Ужин · Гречка с грибами\, яйцом и огур
+ цом
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Гречка с грибами\, яйцом и огурцом.
+URL:https://training.everybodyloves.ru/day/#dinner
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ужин · Гречка с грибами\, яйцом и ог
+ урцом · Гречка с грибами\, яйцом и огурцо
+ м.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-dinner-5@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261225T191500
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Ужин · Курица с запечёнными овощами 
+ и кускусом
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Курица с запечёнными овощами и кус
+ кусом.
+URL:https://training.everybodyloves.ru/day/#dinner
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ужин · Курица с запечёнными овощам
+ и и кускусом · Курица с запечёнными овощ
+ ами и кускусом.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-dinner-6@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261226T191500
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Ужин · Овощное рагу с фасолью и хлебо
+ м
+RRULE:FREQ=WEEKLY
+DESCRIPTION:Овощное рагу с фасолью и хлебом.
+URL:https://training.everybodyloves.ru/day/#dinner
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ужин · Овощное рагу с фасолью и хле
+ бом · Овощное рагу с фасолью и хлебом.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-meditate@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T213000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Медитация
+RRULE:FREQ=DAILY
+DESCRIPTION:Две минуты тишины. Прислушайся к о
+ щущениям и отпусти мысли о делах.
+URL:https://training.everybodyloves.ru/day/#meditate
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Медитация · Две минуты тишины. При
+ слушайся к ощущениям и отпусти мысли о д
+ елах.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ritm-sleep@training.everybodyloves.ru
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T230000
+DURATION:PT1M
+TRANSP:TRANSPARENT
+SUMMARY:Пора спать · будильник на 08:00
+RRULE:FREQ=DAILY
+DESCRIPTION:Поставь будильник на утро в «Часах
+ ». Приглуши свет и отложи телефон.
+URL:https://training.everybodyloves.ru/day/#sleep
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Пора спать · будильник на 08:00 · Пос
+ тавь будильник на утро в «Часах». Приглу
+ ши свет и отложи телефон.
+END:VALARM
+END:VEVENT
+END:VCALENDAR
