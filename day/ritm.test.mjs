@@ -3,6 +3,33 @@ import assert from 'node:assert/strict'
 import {readFile} from 'node:fs/promises'
 import {daily,focus,badges,seconds,calendarPlan,base} from './schedule.js'
 import {buildCalendar} from './calendar.js'
+import {breathAt,breathOptions} from './practice.js'
+import {routines,movementArt} from './movement.js'
+test('four seconds in, four out, finish exactly on a full cycle',()=>{
+  assert.deepEqual(breathOptions,[32,64,120])
+  for(const length of breathOptions){
+    for(let i=0;i<length;i++){
+      const state=breathAt(i+.999)
+      assert.equal(state.count,4-i%4)
+      assert.equal(state.out,i%8>=4)
+      assert.equal(state.cycle,Math.floor(i/8)+1)
+    }
+    assert.ok(breathAt(length-.001).out)
+    assert.equal(breathAt(length).swell,0)
+    assert.equal(breathAt(length-4).swell,1)
+  }
+})
+test('all movement routines include a demonstration, setup and three detailed steps',()=>{
+  assert.deepEqual(Object.keys(routines),['seat','stand','mat'])
+  for(const mode of Object.keys(routines)){
+    assert.match(movementArt(mode),/data-mov/)
+    assert.ok(routines[mode].setup.length>80)
+    assert.equal(routines[mode].steps.length,3)
+    for(const [name,quick,details] of routines[mode].steps){
+      assert.ok(name && quick && details.length>quick.length)
+    }
+  }
+})
 const day='2026-12-29'
 test('daily schedule, local notes, postponing and hiding completed items',()=>{
   const state={days:{[day]:{done:{water1:{kind:'water'}},defer:{breakfast:'11:45'},skip:{move1:true}}},

@@ -1,9 +1,10 @@
 // The training app owns a different scope and cache. Keep its caches intact.
-const cacheName = 'ritm-v1.0.0'
+const cacheName = 'ritm-v1.1.0'
 const scope = self.registration.scope
 const assets = [
   'index.html','ritm.js','style.css','practice.js','practice.css','calendar.js','schedule.js',
-  'glyphs.js','walktime.js','manifest.webmanifest','ritm-180.png','ritm-512.png',
+  'glyphs.js','walktime.js','movement.js','ambience.js','sea.mp3','forest.mp3','rain.mp3',
+  'manifest.webmanifest','ritm-180.png','ritm-512.png',
   'sun.webp','moon.webp','../onest-latin.woff2','../onest-cyrillic.woff2'
 ].map(path=>new URL(path,scope).href)
 self.addEventListener('install',event=>event.waitUntil((async()=>{

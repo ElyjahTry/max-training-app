@@ -16,7 +16,7 @@ const dialog=$('#dialog'), sheet=$('#sheet'), main=$('#main')
 const labels={home:'Сегодня',practice:'Практики',notes:'Заметки',progress:'Прогресс',prefs:'Расписание'}
 const kinds={
   water:['Вода','glass-water','Несколько глотков'],food:['Еда','utensils','Идея для меню'],
-  move:['Разминка','person-standing','1 мин'],breathe:['Дыхание','wind','1 мин'],
+  move:['Разминка','person-standing','1 мин'],breathe:['Дыхание','wind','Вдох 4 с · выдох 4 с'],
   walk:['Прогулка','footprints','20 мин'],meditate:['Медитация','flower-2','2 мин'],
   sleep:['Сон','moon-star','Будильник'],note:['Заметка','notebook-pen','Напоминание']
 }
@@ -202,7 +202,7 @@ function detail(e,msg=''){
     <div class="intro">${symbol(e.kind,29)}<div>${noteText?'':`<h2>${label(e)}</h2>`}<p class="pre">${esc(text)}</p></div></div>
     ${msg?`<p>${esc(msg)}</p>`:''}
     ${noteText?btn('edit:'+e.id,'Открыть заметку','pencil','soft full'):''}
-    ${walking?weatherBlock(e):''}${showActions}`,e.title)
+    ${walking?weatherBlock(e):''}${showActions}${helpFor(e.kind)}`,e.title)
 }
 function start(e) {
   if(!e)return
@@ -212,7 +212,25 @@ function start(e) {
   if(!quick.includes(e.kind))return complete(e)
   const day=today
   open('',kinds[e.kind][0],'practice')
-  cleanup=mountPractice(sheet,{kind:e.kind,day,onDone:n=>complete(e,n,day),onClose:close})
+  cleanup=mountPractice(sheet,{kind:e.kind,day,onDone:(n,mode)=>{
+    const position={seat:'сидя',stand:'стоя',mat:'на коврике'}[mode]
+    complete(position?{...e,title:'Разминка '+position}:e,n,day)
+  },onClose:close})
+}
+function relaxation(){
+  open('','Звуки природы','practice')
+  cleanup=mountPractice(sheet,{kind:'relax',day:today,onClose:close})
+}
+const advice={
+  walk:['Как гулять','Начни с нескольких минут в удобном темпе. Если хочется, прибавь шаг так, чтобы можно было говорить целыми фразами. Перед возвращением немного замедлись.','Если закружилась голова, появилась боль в груди или стало тяжело дышать, остановись и обратись за медицинской помощью.','https://www.nhs.uk/live-well/exercise/walking-for-health/','Ходьба · NHS'],
+  sleep:['Как подготовиться ко сну','Поставь будильник на привычное время подъёма. Приглуши свет и отложи телефон. Попробуй почитать пару страниц книги или немного посидеть в тишине.','По возможности сделай спальню тёмной, тихой и прохладной.','https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits','Режим сна · NIH'],
+  water:['Как пить воду','Держи воду под рукой и пей регулярно в течение дня. Можно начать с нескольких глотков во время паузы. Учитывай жажду, жару и активность.','Если врач ограничил количество жидкости, придерживайся его рекомендаций.','https://www.nhs.uk/live-well/eat-well/water-drinks-nutrition/','Вода и напитки · NHS'],
+  food:['Как собрать тарелку','Выбери овощи или фрукты, добавь источник белка, например яйцо, рыбу или фасоль. Для сытости подойдут картофель или крупа.','Идеи можно менять по вкусу. Учитывай аллергию и ограничения. Баланс складывается за весь день.','https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/','Сбалансированное питание · NHS']
+}
+function helpFor(kind){
+  if(!advice[kind])return ''
+  const [title,first,second,href,name]=advice[kind]
+  return `<details class="advice"><summary>${i('book-open',19)}${title}${i('chevron-down',18)}</summary><p>${first}</p><p>${second}</p><a class="fine" target="_blank" rel="noreferrer" href="${href}">${name}</a></details>`
 }
 function quickStart(kind){
   const e=list().filter(e=>e.kind===kind&&!e.done&&!e.skipped).sort((a,b)=>Math.abs(minutes(a.time)-minutes(clock()))-Math.abs(minutes(b.time)-minutes(clock())))[0]
@@ -223,16 +241,18 @@ function sleepView(e){
   <div class="centered">${symbol('sleep',39)}<div class="bigtime">${S.wake}</div><h3>Подъём завтра</h3></div>
   <p>Открой «Часы» на iPhone и поставь будильник на ${S.wake}. Можно сказать Siri «Разбуди меня в ${S.wake}».</p>
   <p class="fine">«Ритм» напоминает о будильнике. Сигнал ставишь ты в «Часах».</p>
+  ${helpFor('sleep')}
   <form id="wakeup" class="line"><label>Мой подъём</label>${fieldTime('wake',S.wake,'Мой подъём')}<button class="text">Сохранить</button></form>
   ${btn('done:'+e.id,'Будильник поставлен','check','primary full')}
   ${btn('defer:'+e.id,'Ещё 15 минут','clock-3','soft full')}`,'Время сна')
 }
 function practicePage(){
-  const hints={breathe:'Вдыхай и выдыхай вместе с цветком.',move:'Три мягких движения сидя.',meditate:'Новая тема каждый день и подсказки по ходу практики.',walk:'Подбор времени по погоде и таймер прогулки.'}
+  const hints={breathe:'Вдох 4 секунды, выдох 4 секунды. Без задержек.',move:'Сидя, стоя или на коврике. Три движения с показом техники.',meditate:'Новая тема каждый день и подсказки по ходу практики.',walk:'Подбор времени по погоде и таймер прогулки.'}
   return `<div class="subpage"><div class="pagehead"><h1>Практики</h1></div>
     ${S.walk?activeWalk():''}
+    <button class="listen" data-do="relax">${symbol('walk',24,'headphones')}<span><b>Звуки природы</b><small>Дождь, море и лес · 5–20 мин</small></span>${i('play',23)}</button>
     <div class="grid2">${quick.map(k=>`<button class="panel practice-card ${k}" data-do="quick:${k}">${symbol(k,32)}
-    <h2>${kinds[k][0]}</h2><p>${hints[k]}</p><b>${i('play',18)} ${k==='walk'?'Таймер':k==='meditate'?'1–3 мин':'30 с – 2 мин'}</b></button>`).join('')}</div>
+    <h2>${kinds[k][0]}</h2><p>${hints[k]}</p><b>${i('play',18)} ${k==='walk'?'Таймер':k==='meditate'?'1–3 мин':k==='breathe'?'32 с – 2 мин':'30 с – 2 мин'}</b></button>`).join('')}</div>
     </div>`
 }
 function activeWalk(){
@@ -285,7 +305,7 @@ function walkView(e=item('walk')){
   ${w?`<div class="row buttons">${btn('walktoggle',w.start?'Пауза':'Продолжить',w.start?'pause':'play','soft')}${btn('walkfinish','Завершить','check')}</div>
     ${btn('walkdiscard','Сбросить таймер','','link full')}`:`${btn('walkstart:'+e.id,'Начать прогулку','play','primary full')}
     ${e.id==='walk'?`<p>Сегодня в ${e.time}. ${esc(record().forecast?.reason||'Можно изменить время в плане.')}</p>`:''}
-    ${weatherBlock(e)}`}`,'Прогулка')
+    ${weatherBlock(e)}`}${helpFor('walk')}`,'Прогулка')
   updateTimer()
 }
 function toggleWalk(){
@@ -400,6 +420,7 @@ function settings(){
     <p>План, заметки и прогресс хранятся на устройстве. Очистка данных сайта удалит их. Онлайн нужен для первой загрузки, прогноза и подписки на календарь.</p>
     <p>Еда и время занятий — просто идеи. Учитывай свои ограничения. Дыши без усилия и остановись, если некомфортно.</p>
     <div class="links"><a href="https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/" target="_blank" rel="noreferrer">Питание · NHS</a><a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/" target="_blank" rel="noreferrer">Дыхание · NHS</a><a href="https://www.nhs.uk/mental-health/self-help/tips-and-support/mindfulness/" target="_blank" rel="noreferrer">Практики внимания · NHS</a></div>
+    <div class="links"><a target="_blank" rel="noreferrer" href="https://www.ouh.nhs.uk/media/i1jharcr/85296exercises.pdf">Разминка сидя · NHS</a><a target="_blank" rel="noreferrer" href="https://roh.nhs.uk/services-information/therapy/otago-strength-and-balance-exercises">Стоя с опорой · NHS</a><a target="_blank" rel="noreferrer" href="https://www.nhs.uk/live-well/exercise/strength-exercises/">Приседания · NHS</a><a target="_blank" rel="noreferrer" href="https://www.uhsussex.nhs.uk/resources/bed-exercises/">Лёжа · NHS</a></div>
     <a class="btn soft full" href="/" target="_blank" rel="noopener">${i('dumbbell',20)} Тренировки</a></section></div>`
 }
 function changePlan(input){
@@ -491,6 +512,7 @@ function act(cmd){
     case 'alerts': return alerts()
     case 'filter': filter=id;return render()
     case 'quick': return quickStart(id)
+    case 'relax':return relaxation()
     case 'start': return start(e)
     case 'tick': return e&&tick(e)
     case 'done': return e&&complete(e)

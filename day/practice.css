@@ -162,3 +162,71 @@
   .pr-session button { transition: none; }
   .pr-session button:active { transform: none; }
 }
+.pr-main .pr-illustration{width:min(70%,222px,27svh);margin:7px auto 13px}
+.pr-session[data-kind=move] .pr-illustration{width:min(65%,212px,25svh)}
+.pr-main .pr-prompt{min-height:7.7rem}
+.pr-session .pr-modes{margin:10px 0 6px}
+.pr-modes button,.pr-durations button{padding-inline:3px}
+.pr-tools,.pr-guide-nav{display:flex;align-items:center;gap:10px}
+.pr-tools button,.pr-guide-nav button{flex:1;min-height:46px;color:#205745;background:#f0f3eb;font-size:.95rem;letter-spacing:-.02em}
+.pr-tools .pr-audio{background:#e8f1f3;color:#275c65}
+.pr-tools button svg{width:19px;height:19px}
+.pr-guide-nav .pr-next{background:var(--pr-forest);color:white;flex:1.35}
+.pr-session .pr-mini .pr-illustration{width:min(190px,24svh);margin:5px auto 18px}
+.pr-guide-text{text-align:left;min-height:10.7rem}
+.pr-guide-text h2{margin-bottom:10px}
+.pr-guide-text p,.pr-caption{color:var(--pr-quiet);line-height:1.5}
+.pr-caption{margin-top:12px;text-align:left}
+.pr-pages{display:flex;align-items:center;justify-content:center;margin:10px auto}
+.pr-pages button{min-width:40px;height:44px}
+.pr-pages span{height:8px;width:8px;border-radius:20px;background:#d6e3d7}
+.pr-pages [aria-pressed=true] span{width:24px;background:#267253}
+.sound-list{display:grid;gap:8px;margin:18px 0}
+.pr-session .sound-option{padding:10px 14px;min-height:65px;background:#f3f5ef;text-align:left;justify-content:flex-start;gap:14px;border:1px solid transparent;border-radius:19px;line-height:1.25}
+.sound-option small,.listen small{display:block;font-weight:450;margin-top:3px}
+.sound-option[aria-pressed=true]{background:#e7f2e7;border-color:#70a68b}
+.sound-glyph,.sound-tick{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:50%;background:#fff}
+.sound-tick{margin-left:auto;background:var(--pr-forest);color:#fff;width:25px;height:25px}
+.pr-session .sound-tick svg{width:17px;height:17px}
+.sound-option[aria-pressed=false] .sound-tick{visibility:hidden}
+.sound-rain{color:#5060ac}.sound-sea{color:#1a75a4}.sound-forest{color:#28805d}
+.volume{display:flex;align-items:center;flex-wrap:wrap;gap:3px 8px;font-size:.95rem;font-weight:570;margin:14px 0}
+.volume input{appearance:auto;width:100%;accent-color:var(--green);height:44px;margin:0}
+.volume output{margin-left:auto;color:var(--pr-quiet)}
+.sound-error:not(:empty){font-size:.92rem;color:#864514;margin:8px auto}
+.listen{width:100%;margin-top:18px;background:linear-gradient(90deg,#103e46 0%,#143f49db 46%,#103e4622 100%),url(moon.webp) right 60%/cover;border-radius:var(--rad);color:white;display:flex;align-items:center;gap:15px;text-align:left;min-height:118px;padding:var(--pad)}
+.listen b{font-size:1.26rem;letter-spacing:-.035em}.listen small{color:#edf9ef}.listen .symbol{background:#ffffff33;color:#fff}
+.subpage .listen{margin:0 0 18px}
+.listen>svg{margin-left:auto;background:#fff;color:#203730;border-radius:50%;padding:11px;width:44px;height:44px}
+.advice{border-radius:16px;background:#eff4ed;padding:0 15px;margin-top:15px}
+.advice summary{font-weight:550;display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;padding:14px 0;color:#265344}
+.advice summary::-webkit-details-marker{display:none}
+.advice summary svg:last-child{margin-left:auto}
+.advice[open] summary svg:last-child{transform:rotate(180deg)}
+.advice[open]{padding-bottom:14px}
+.advice p{margin:0 0 11px;color:var(--pr-quiet,#49675c)}
+@media(max-width:540px){
+  .subpage .listen{margin-bottom:12px;gap:12px;min-height:102px;padding:16px}
+  .listen b{font-size:1.12rem}.listen small{font-size:.83rem}
+  .listen>svg{height:37px;width:37px;padding:9px}
+}
+@media(max-height:760px),(max-width:360px){
+  .pr-main .pr-illustration,.pr-session[data-kind=move] .pr-illustration{width:min(58%,185px,24svh);margin:4px auto 8px}
+  .pr-session .pr-modes{margin:4px auto}
+  .pr-main .pr-prompt{min-height:6.7rem;margin-bottom:10px}
+  .pr-tools button,.pr-modes button{font-size:.88rem;gap:5px}
+  .pr-modes,.pr-durations{min-height:48px}
+  .pr-modes button,.pr-durations button{min-height:40px}
+  .pr-session .pr-primary{min-height:48px}
+}
+@media(max-width:360px){
+  .pr-tools button{font-size:.85rem}
+  .pr-tools button svg{width:17px;height:17px}
+  .pr-session .pr-instruction{font-size:.94rem}
+  .listen .symbol{display:none}
+}
+@media(max-height:625px){
+  .pr-session .pr-picture .pr-illustration{width:min(50%,20svh)}
+  .pr-session .pr-modes{margin:2px 0}
+  .pr-session .pr-title{font-size:1.24rem}
+}
