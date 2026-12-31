@@ -51,7 +51,8 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET' || !request.url.startsWith(SCOPE)) return;
-  if (request.url.startsWith(SCOPE + 'day/') || new URL(request.url).pathname === '/day') return;
+  // These apps have their own entry points and offline behavior.
+  if (/^\/(?:day|peremotka)(?:\/|$)/.test(new URL(request.url).pathname)) return;
   // Pin HTML and assets to one installed release. The browser independently
   // checks sw.js on navigation, and settings can force a registration update.
   if (request.mode === 'navigate') {
